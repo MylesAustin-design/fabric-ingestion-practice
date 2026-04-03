@@ -1,0 +1,6 @@
+property_id,property_code,post,region,bedrooms,active_flag
+1001,BLD-101,Fort Bliss,West,2,True
+1002,BLD-205,Fort Stewart,Central,3,True
+1003,VIL-310,Fort Liberty,East,4,True
+1004,QTR-412,Fort Cavazos,East,2,True
+1005,HSG-550,Fort Cavazos,South,3,False

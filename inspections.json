@@ -1,0 +1,1332 @@
+[
+  {
+    "inspection_id": "INSP-5000",
+    "work_order_id": "WO-100062",
+    "inspection_type": "QC",
+    "inspection_date": "2025-02-08",
+    "inspector": {
+      "employee_id": 203,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 83,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5001",
+    "work_order_id": "WO-100078",
+    "inspection_type": "QA",
+    "inspection_date": "2025-01-31",
+    "inspector": {
+      "employee_id": 218,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 82,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5002",
+    "work_order_id": "WO-100115",
+    "inspection_type": "QA",
+    "inspection_date": "2025-02-01",
+    "inspector": {
+      "employee_id": 207,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 78,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5003",
+    "work_order_id": "WO-100118",
+    "inspection_type": "QA",
+    "inspection_date": "2025-02-01",
+    "inspector": {
+      "employee_id": 213,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 98,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5004",
+    "work_order_id": "WO-100088",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-04-01",
+    "inspector": {
+      "employee_id": 215,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 89,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5005",
+    "work_order_id": "WO-100010",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-04-26",
+    "inspector": {
+      "employee_id": 221,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 92,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5006",
+    "work_order_id": "WO-100068",
+    "inspection_type": "QA",
+    "inspection_date": "2025-05-13",
+    "inspector": {
+      "employee_id": 236,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 83,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5007",
+    "work_order_id": "WO-100103",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-04-26",
+    "inspector": {
+      "employee_id": 200,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 94,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5008",
+    "work_order_id": "WO-100089",
+    "inspection_type": "QA",
+    "inspection_date": "2025-02-27",
+    "inspector": {
+      "employee_id": 239,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 84,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5009",
+    "work_order_id": "WO-100096",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-03-07",
+    "inspector": {
+      "employee_id": 225,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 92,
+      "pass_fail": "Pass",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5010",
+    "work_order_id": "WO-100038",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-01-30",
+    "inspector": {
+      "employee_id": 223,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 80,
+      "pass_fail": "Fail",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5011",
+    "work_order_id": "WO-100001",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-02-06",
+    "inspector": {
+      "employee_id": 220,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 88,
+      "pass_fail": "Pass",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5012",
+    "work_order_id": "WO-100023",
+    "inspection_type": "QC",
+    "inspection_date": "2025-03-02",
+    "inspector": {
+      "employee_id": 215,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 80,
+      "pass_fail": "Fail",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5013",
+    "work_order_id": "WO-100039",
+    "inspection_type": "QC",
+    "inspection_date": "2025-04-22",
+    "inspector": {
+      "employee_id": 201,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 75,
+      "pass_fail": "Fail",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5014",
+    "work_order_id": "WO-100114",
+    "inspection_type": "QA",
+    "inspection_date": "2025-02-23",
+    "inspector": {
+      "employee_id": 203,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 92,
+      "pass_fail": "Pass",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5015",
+    "work_order_id": "WO-100070",
+    "inspection_type": "QC",
+    "inspection_date": "2025-03-03",
+    "inspector": {
+      "employee_id": 219,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 97,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5016",
+    "work_order_id": "WO-100022",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-04-13",
+    "inspector": {
+      "employee_id": 218,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 84,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5017",
+    "work_order_id": "WO-100015",
+    "inspection_type": "QA",
+    "inspection_date": "2025-05-07",
+    "inspector": {
+      "employee_id": 203,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 71,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5018",
+    "work_order_id": "WO-100078",
+    "inspection_type": "QC",
+    "inspection_date": "2025-02-04",
+    "inspector": {
+      "employee_id": 204,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 90,
+      "pass_fail": "Pass",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5019",
+    "work_order_id": "WO-100016",
+    "inspection_type": "QC",
+    "inspection_date": "2025-05-07",
+    "inspector": {
+      "employee_id": 212,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 79,
+      "pass_fail": "Fail",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5020",
+    "work_order_id": "WO-100108",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-03-05",
+    "inspector": {
+      "employee_id": 239,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 73,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5021",
+    "work_order_id": "WO-100070",
+    "inspection_type": "QC",
+    "inspection_date": "2025-02-28",
+    "inspector": {
+      "employee_id": 237,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 72,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5022",
+    "work_order_id": "WO-100066",
+    "inspection_type": "QA",
+    "inspection_date": "2025-02-08",
+    "inspector": {
+      "employee_id": 233,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 83,
+      "pass_fail": "Fail",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5023",
+    "work_order_id": "WO-100048",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-05-02",
+    "inspector": {
+      "employee_id": 203,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 86,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5024",
+    "work_order_id": "WO-100019",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-04-20",
+    "inspector": {
+      "employee_id": 223,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 73,
+      "pass_fail": "Fail",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5025",
+    "work_order_id": "WO-100088",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-03-27",
+    "inspector": {
+      "employee_id": 233,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 79,
+      "pass_fail": "Fail",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5026",
+    "work_order_id": "WO-100091",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-01-20",
+    "inspector": {
+      "employee_id": 208,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 70,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5027",
+    "work_order_id": "WO-100049",
+    "inspection_type": "QA",
+    "inspection_date": "2025-04-18",
+    "inspector": {
+      "employee_id": 229,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 73,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5028",
+    "work_order_id": "WO-100031",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-03-18",
+    "inspector": {
+      "employee_id": 207,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 75,
+      "pass_fail": "Fail",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5029",
+    "work_order_id": "WO-100007",
+    "inspection_type": "QA",
+    "inspection_date": "2025-05-01",
+    "inspector": {
+      "employee_id": 235,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 83,
+      "pass_fail": "Fail",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5030",
+    "work_order_id": "WO-100102",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-02-01",
+    "inspector": {
+      "employee_id": 213,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 87,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5031",
+    "work_order_id": "WO-100086",
+    "inspection_type": "QC",
+    "inspection_date": "2025-03-30",
+    "inspector": {
+      "employee_id": 211,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 77,
+      "pass_fail": "Fail",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5032",
+    "work_order_id": "WO-100112",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-03-19",
+    "inspector": {
+      "employee_id": 231,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 72,
+      "pass_fail": "Fail",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5033",
+    "work_order_id": "WO-100033",
+    "inspection_type": "QC",
+    "inspection_date": "2025-03-18",
+    "inspector": {
+      "employee_id": 215,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 85,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5034",
+    "work_order_id": "WO-100052",
+    "inspection_type": "QA",
+    "inspection_date": "2025-01-14",
+    "inspector": {
+      "employee_id": 205,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 81,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5035",
+    "work_order_id": "WO-100010",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-05-01",
+    "inspector": {
+      "employee_id": 205,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 84,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5036",
+    "work_order_id": "WO-100066",
+    "inspection_type": "QA",
+    "inspection_date": "2025-01-27",
+    "inspector": {
+      "employee_id": 210,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 99,
+      "pass_fail": "Pass",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5037",
+    "work_order_id": "WO-100045",
+    "inspection_type": "QA",
+    "inspection_date": "2025-01-30",
+    "inspector": {
+      "employee_id": 200,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 73,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5038",
+    "work_order_id": "WO-100072",
+    "inspection_type": "QC",
+    "inspection_date": "2025-04-24",
+    "inspector": {
+      "employee_id": 216,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 72,
+      "pass_fail": "Fail",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5039",
+    "work_order_id": "WO-100079",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-02-18",
+    "inspector": {
+      "employee_id": 205,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 75,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5040",
+    "work_order_id": "WO-100088",
+    "inspection_type": "QC",
+    "inspection_date": "2025-04-04",
+    "inspector": {
+      "employee_id": 206,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 81,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5041",
+    "work_order_id": "WO-100081",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-03-07",
+    "inspector": {
+      "employee_id": 237,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 80,
+      "pass_fail": "Fail",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5042",
+    "work_order_id": "WO-100095",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-03-26",
+    "inspector": {
+      "employee_id": 230,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 90,
+      "pass_fail": "Pass",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5043",
+    "work_order_id": "WO-100099",
+    "inspection_type": "QA",
+    "inspection_date": "2025-02-03",
+    "inspector": {
+      "employee_id": 221,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 76,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5044",
+    "work_order_id": "WO-100076",
+    "inspection_type": "QA",
+    "inspection_date": "2025-03-21",
+    "inspector": {
+      "employee_id": 239,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 93,
+      "pass_fail": "Pass",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5045",
+    "work_order_id": "WO-100105",
+    "inspection_type": "QC",
+    "inspection_date": "2025-01-21",
+    "inspector": {
+      "employee_id": 231,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 71,
+      "pass_fail": "Fail",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5046",
+    "work_order_id": "WO-100018",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-04-13",
+    "inspector": {
+      "employee_id": 215,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 94,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5047",
+    "work_order_id": "WO-100077",
+    "inspection_type": "QC",
+    "inspection_date": "2025-03-09",
+    "inspector": {
+      "employee_id": 228,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 79,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5048",
+    "work_order_id": "WO-100079",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-02-01",
+    "inspector": {
+      "employee_id": 218,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 90,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5049",
+    "work_order_id": "WO-100063",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-02-18",
+    "inspector": {
+      "employee_id": 203,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 80,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5050",
+    "work_order_id": "WO-100101",
+    "inspection_type": "QA",
+    "inspection_date": "2025-05-16",
+    "inspector": {
+      "employee_id": 217,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 88,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5051",
+    "work_order_id": "WO-100089",
+    "inspection_type": "QC",
+    "inspection_date": "2025-03-14",
+    "inspector": {
+      "employee_id": 218,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 93,
+      "pass_fail": "Pass",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5052",
+    "work_order_id": "WO-100079",
+    "inspection_type": "QC",
+    "inspection_date": "2025-02-06",
+    "inspector": {
+      "employee_id": 237,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 75,
+      "pass_fail": "Fail",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5053",
+    "work_order_id": "WO-100088",
+    "inspection_type": "QC",
+    "inspection_date": "2025-03-27",
+    "inspector": {
+      "employee_id": 235,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 92,
+      "pass_fail": "Pass",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5054",
+    "work_order_id": "WO-100086",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-04-08",
+    "inspector": {
+      "employee_id": 236,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 88,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5055",
+    "work_order_id": "WO-100022",
+    "inspection_type": "QC",
+    "inspection_date": "2025-04-18",
+    "inspector": {
+      "employee_id": 227,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 90,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5056",
+    "work_order_id": "WO-100052",
+    "inspection_type": "QA",
+    "inspection_date": "2025-01-23",
+    "inspector": {
+      "employee_id": 203,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 78,
+      "pass_fail": "Fail",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Bliss",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5057",
+    "work_order_id": "WO-100015",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-05-10",
+    "inspector": {
+      "employee_id": 212,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 90,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5058",
+    "work_order_id": "WO-100039",
+    "inspection_type": "QA",
+    "inspection_date": "2025-04-12",
+    "inspector": {
+      "employee_id": 231,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 94,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5059",
+    "work_order_id": "WO-100090",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-05-06",
+    "inspector": {
+      "employee_id": 206,
+      "name": "J. Carter"
+    },
+    "result": {
+      "score": 77,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5060",
+    "work_order_id": "WO-100033",
+    "inspection_type": "QA",
+    "inspection_date": "2025-03-13",
+    "inspector": {
+      "employee_id": 211,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 93,
+      "pass_fail": "Pass",
+      "issues_found": 3
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5061",
+    "work_order_id": "WO-100109",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-04-09",
+    "inspector": {
+      "employee_id": 238,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 98,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1003
+    }
+  },
+  {
+    "inspection_id": "INSP-5062",
+    "work_order_id": "WO-100084",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-03-23",
+    "inspector": {
+      "employee_id": 224,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 93,
+      "pass_fail": "Pass",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5063",
+    "work_order_id": "WO-100036",
+    "inspection_type": "QA",
+    "inspection_date": "2025-04-20",
+    "inspector": {
+      "employee_id": 228,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 89,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Liberty",
+      "property_id": 1004
+    }
+  },
+  {
+    "inspection_id": "INSP-5064",
+    "work_order_id": "WO-100047",
+    "inspection_type": "Move-In",
+    "inspection_date": "2025-03-15",
+    "inspector": {
+      "employee_id": 200,
+      "name": "R. Cole"
+    },
+    "result": {
+      "score": 83,
+      "pass_fail": "Fail",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1002
+    }
+  },
+  {
+    "inspection_id": "INSP-5065",
+    "work_order_id": "WO-100084",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-03-23",
+    "inspector": {
+      "employee_id": 214,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 97,
+      "pass_fail": "Pass",
+      "issues_found": 0
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5066",
+    "work_order_id": "WO-100112",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-03-25",
+    "inspector": {
+      "employee_id": 212,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 96,
+      "pass_fail": "Pass",
+      "issues_found": 2
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1001
+    }
+  },
+  {
+    "inspection_id": "INSP-5067",
+    "work_order_id": "WO-100084",
+    "inspection_type": "QC",
+    "inspection_date": "2025-03-24",
+    "inspector": {
+      "employee_id": 232,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 85,
+      "pass_fail": "Pass",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Stewart",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5068",
+    "work_order_id": "WO-100029",
+    "inspection_type": "Annual",
+    "inspection_date": "2025-04-13",
+    "inspector": {
+      "employee_id": 236,
+      "name": "L. Evans"
+    },
+    "result": {
+      "score": 82,
+      "pass_fail": "Fail",
+      "issues_found": 4
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1005
+    }
+  },
+  {
+    "inspection_id": "INSP-5069",
+    "work_order_id": "WO-100112",
+    "inspection_type": "QA",
+    "inspection_date": "2025-04-02",
+    "inspector": {
+      "employee_id": 239,
+      "name": "M. Diaz"
+    },
+    "result": {
+      "score": 100,
+      "pass_fail": "Pass",
+      "issues_found": 1
+    },
+    "site": {
+      "post": "Fort Cavazos",
+      "property_id": 1001
+    }
+  }
+]
